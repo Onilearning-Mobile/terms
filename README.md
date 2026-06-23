@@ -4,6 +4,11 @@ Repositório público dos **Termos de Uso e Política de Privacidade** dos aplic
 
 Deploy: https://onilearning-mobile.github.io/tearms
 
+Links diretos:
+
+- Portal do Aluno: https://onilearning-mobile.github.io/tearms/portal-do-aluno/terms.html
+- Bem-Estar: https://onilearning-mobile.github.io/tearms/seja/terms.html
+
 ---
 
 ## Estrutura
