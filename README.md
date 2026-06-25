@@ -2,12 +2,12 @@
 
 Repositório público dos **Termos de Uso e Política de Privacidade** dos aplicativos da Onilearning.
 
-Deploy: https://onilearning-mobile.github.io/tearms
+Deploy: https://onilearning-mobile.github.io/terms
 
 Links diretos:
 
-- Portal do Aluno: https://onilearning-mobile.github.io/tearms/portal-do-aluno/terms.html
-- Bem-Estar: https://onilearning-mobile.github.io/tearms/seja/terms.html
+- Portal do Aluno: https://onilearning-mobile.github.io/terms/portal-do-aluno/terms.html
+- Bem-Estar: https://onilearning-mobile.github.io/terms/seja/terms.html
 
 ---
 
