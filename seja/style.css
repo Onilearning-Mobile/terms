@@ -1,23 +1,17 @@
 @import url('../shared/base.css');
 
-header {
-  background: linear-gradient(135deg, #1f2937 0%, #374151 100%);
-}
-
-header img {
-  width: 120px;
-}
-
-header h1 {
-  color: #ffffff;
-}
-
-footer strong {
-  color: #1f2937;
-}
-
-@media (max-width: 640px) {
-  header img {
-    width: 96px;
-  }
+:root {
+  --primary: #d26934;
+  --heading: #d26934;
+  --link: #a9501f;
+  --foreground: #262626;
+  --text: #404040;
+  --muted-foreground: #525252;
+  --background: #ffffff;
+  --card-background: #ffffff;
+  --soft-background: #fff8f0;
+  --header-background: #fff8f0;
+  --border: #f1e3d6;
+  --radius: 16px;
+  --logo-width: 150px;
 }
