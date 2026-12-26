@@ -21,6 +21,6 @@ Links diretos:
 
 ## Contato
 
-Dúvidas sobre os termos, LGPD ou suporte técnico: suporte@onilearning.com.br
+Dúvidas sobre os termos, LGPD ou suporte técnico: oniconnect@onilearning.com.br
 
 © Onilearning. Todos os direitos reservados.
