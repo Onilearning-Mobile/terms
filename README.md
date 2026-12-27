@@ -11,6 +11,12 @@ Links diretos:
 
 ---
 
+## Cópia no domínio do Seja
+
+O texto de `seja/terms.html` também é publicado em https://seja.app.br/privacidade, a partir de `apps/native/public/privacidade.html` do repositório `seja-mono`. Ao mudar um, mude o outro na mesma entrega.
+
+---
+
 ## Estrutura
 
 - `portal-do-aluno/terms.html` — Termos de Uso do Portal do Aluno.
